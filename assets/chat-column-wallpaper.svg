@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Translucent reading-pane veil anchored directly between the left/right framing hairlines -->
+    <linearGradient id="readingVeil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17191c" stop-opacity="0.34"/>
+      <stop offset="5%" stop-color="#17191c" stop-opacity="0.48"/>
+      <stop offset="95%" stop-color="#17191c" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#17191c" stop-opacity="0.34"/>
+    </linearGradient>
+    <!-- Subtle inner glacial-cyan glass refraction next to framing hairlines -->
+    <linearGradient id="edgeSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0.026"/>
+      <stop offset="3.5%" stop-color="#7ec8d9" stop-opacity="0"/>
+      <stop offset="96.5%" stop-color="#7ec8d9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0.026"/>
+    </linearGradient>
+    <!-- Vertical fade for glacial-cyan framing hairlines (userSpaceOnUse avoids 0-width line bbox bug) -->
+    <linearGradient id="hairlineFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#7ec8d9" stop-opacity="0.13"/>
+      <stop offset="88%" stop-color="#7ec8d9" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="0" width="997" height="1000" fill="url(#readingVeil)"/>
+  <rect x="1.5" y="0" width="997" height="1000" fill="url(#edgeSheen)"/>
+  <line x1="1.5" y1="0" x2="1.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <line x1="998.5" y1="0" x2="998.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+</svg>

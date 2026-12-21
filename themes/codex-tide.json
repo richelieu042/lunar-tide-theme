@@ -1,0 +1,62 @@
+{
+  "id": "codex-tide",
+  "label": "Codex Tide",
+  "mode": "dark",
+  "seeds": {
+    "background": "#17191c",
+    "foreground": "#eceff2",
+    "primary": "#7ec8d9",
+    "primaryForeground": "#0f1619",
+    "codeForeground": "#96dce6",
+    "sidebar": "#1e2125",
+    "card": "#25292e",
+    "homeGlow": "#7ec8d933",
+    "border": "#e6f3ff18",
+    "cardBorder": "#e6f3ff24",
+    "link": "#82b8f5",
+    "success": "#6fd19f",
+    "warning": "#e6bc70",
+    "error": "#ef8585",
+    "sidebarStrong": "#23272c",
+    "cardStrong": "#2c3137",
+    "borderStrong": "#e6f3ff30",
+    "cardBorderStrong": "#e6f3ff40"
+  },
+  "syntax": {
+    "comment": "#969ea8",
+    "punctuation": "#a5aeb8",
+    "property": "#a8d4f0",
+    "deleted": "#ef8585",
+    "inserted": "#6fd19f",
+    "tag": "#e88d96",
+    "constant": "#f09f78",
+    "number": "#e8b872",
+    "string": "#8ed6a6",
+    "attrName": "#9ec3ec",
+    "builtin": "#63d2d9",
+    "operator": "#89c9d8",
+    "variable": "#eceff2",
+    "attrValue": "#a7dfb8",
+    "keyword": "#baa0ff",
+    "function": "#7dc0ff",
+    "className": "#f0d596",
+    "regex": "#e59ac2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tide-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/tide-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.35
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

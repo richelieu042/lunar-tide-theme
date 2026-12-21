@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="codexSky" cx="42%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#28303a"/>
+      <stop offset="62%" stop-color="#1b2026"/>
+      <stop offset="100%" stop-color="#121519"/>
+    </radialGradient>
+    <radialGradient id="horizonMist" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1b2026" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#539fb5" stop-opacity="0.84"/>
+      <stop offset="50%" stop-color="#7ec8d9" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#539fb5" stop-opacity="0.84"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#65b5ca"/>
+      <stop offset="50%" stop-color="#7ec8d9"/>
+      <stop offset="100%" stop-color="#9ad8e6"/>
+    </linearGradient>
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1b2026" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="badgeClip">
+      <circle cx="64" cy="64" r="49"/>
+    </clipPath>
+  </defs>
+  <!-- Cool charcoal-slate circular badge with glacial-cyan stroke -->
+  <circle cx="64" cy="64" r="50" fill="url(#codexSky)" stroke="#7ec8d9" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#e6f3ff" stroke-opacity="0.14" stroke-width="1"/>
+  <g clip-path="url(#badgeClip)">
+    <!-- Horizon mist echoing the moonlit ocean wallpaper -->
+    <ellipse cx="64" cy="72" rx="46" ry="20" fill="url(#horizonMist)"/>
+    <!-- Moon halo & crescent moon -->
+    <circle cx="56" cy="47" r="24" fill="url(#moonHalo)"/>
+    <path d="M62 30 A16 16 0 1 0 71 58 A13 13 0 1 1 62 30 Z" fill="#eceff2"/>
+    <!-- Warm amber, pearl, and twilight-lavender stars -->
+    <circle cx="80" cy="40" r="2.6" fill="#e8b872"/>
+    <circle cx="41" cy="36" r="1.4" fill="#eceff2" opacity="0.82"/>
+    <circle cx="88" cy="54" r="1.4" fill="#baa0ff" opacity="0.88"/>
+    <!-- Layered glacial-cyan tide waves -->
+    <path d="M12 76 Q36 66, 62 76 T116 74 L116 116 L12 116 Z" fill="url(#waveBack)"/>
+    <path d="M12 85 Q40 75, 68 85 T116 83 L116 116 L12 116 Z" fill="url(#waveFront)" opacity="0.93"/>
+    <path d="M12 95 Q44 88, 72 96 T116 93" fill="none" stroke="#eceff2" stroke-opacity="0.46" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
