@@ -10,5 +10,19 @@
 
 ## 安装与使用
 
-1. 将本项目放入反重力的全局插件目录 `~/.gemini/config/plugins/codex-tide-theme`。
-2. 在反重力的插件管理页面启用该插件，并在主题卡片中点击应用，或在外观设置的主题预设中切换即可生效。
+### 1. 安装插件
+
+- **通过 `agy` 命令行一键安装**：
+  ```bash
+  agy plugin install https://github.com/richelieu042/codex-tide-theme
+  ```
+  后续主题有更新时，再次执行同一条安装命令即可直接覆盖升级到最新版本。
+- **无命令行工具（直接克隆仓库）**：
+  ```bash
+  git clone https://github.com/richelieu042/codex-tide-theme.git ~/.gemini/config/plugins/codex-tide-theme
+  ```
+  后续主题有改动时，进入该目录执行 `git pull` 即可同步更新（反重力会自动刷新已加载的主题文件）。
+
+### 2. 应用主题
+
+在反重力的插件管理页面确认该插件处于启用状态，在主题卡片中点击应用，或前往外观设置的主题预设中切换即可生效。
