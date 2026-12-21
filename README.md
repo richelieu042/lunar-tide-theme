@@ -1,9 +1,14 @@
-# Codex Tide Theme
+# 潮汐主题
 
-Cool charcoal-slate dark UI theme with glacial-cyan (`#7ec8d9`) accents, high-contrast semantic syntax colors, and moonlit ocean tide wallpapers.
+专为**反重力**打造的冷调炭岩暗色界面主题插件，采用冰川青（`#7ec8d9`）主强调色、高对比度语义化代码配色与月夜海潮系列壁纸。
 
-## Highlights
+## 设计亮点
 
-- **Cohesive Charcoal-Slate Surfaces**: Uniform cool-slate hierarchy across canvas (`#17191c`), sidebar (`#1e2125`), and cards (`#25292e`) with moonlight-tinted hairline borders.
-- **Distinct Syntax Palette**: Clear color separation between inline code (`#96dce6`), object properties (`#a8d4f0`), strings (`#8ed6a6`), operators (`#89c9d8`), builtins (`#63d2d9`), functions (`#7dc0ff`), keywords (`#baa0ff`), types (`#f0d596`), and constants (`#f09f78`), meeting WCAG AA contrast across surfaces.
-- **Framed Glass Reading Column**: Moonlit ocean wallpaper on Home and Chat paired with a hairline-framed translucent reading column (`chatColumn`) that preserves contrast even across bright lunar highlights.
+- **统一的冷调炭岩层级**：画布（`#17191c`）、侧边栏（`#1e2125`）与卡片（`#25292e`）保持一致的冷灰石板层次，搭配月光色调微透细边框，并支持高对比度模式。
+- **清晰易辨的语法配色**：明确区分行内代码（`#96dce6`）、对象属性（`#a8d4f0`）、字符串（`#8ed6a6`）、运算符（`#89c9d8`）、内置符号（`#63d2d9`）、函数（`#7dc0ff`）、关键字（`#baa0ff`）、类型（`#f0d596`）与常量（`#f09f78`），在不同层级表面均具备高可读对比度。
+- **海潮壁纸与细框玻璃阅读列**：首页与对话界面配备月夜海潮背景壁纸，搭配细框半透明阅读列，即使在明亮的月光高光区域也能保持清晰稳定的文字对比度。
+
+## 安装与使用
+
+1. 将本项目放入反重力的全局插件目录 `~/.gemini/config/plugins/codex-tide-theme`。
+2. 在反重力的插件管理页面启用该插件，并在主题卡片中点击应用，或在外观设置的主题预设中切换即可生效。
