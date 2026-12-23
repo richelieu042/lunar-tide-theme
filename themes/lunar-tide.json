@@ -14,7 +14,7 @@
     "border": "#e6f3ff18",
     "cardBorder": "#e6f3ff24",
     "link": "#82b8f5",
-    "success": "#6fd19f",
+    "success": "#57d4ad",
     "warning": "#e6bc70",
     "error": "#ef8585",
     "sidebarStrong": "#23272c",
@@ -23,24 +23,24 @@
     "cardBorderStrong": "#e6f3ff40"
   },
   "syntax": {
-    "comment": "#969ea8",
-    "punctuation": "#a5aeb8",
+    "comment": "#939eb0",
+    "punctuation": "#b4beca",
     "property": "#bae0f7",
     "deleted": "#ef8585",
-    "inserted": "#6fd19f",
+    "inserted": "#57d4ad",
     "tag": "#f285a8",
     "constant": "#f09f78",
-    "number": "#e8b872",
-    "string": "#8ed6a6",
+    "number": "#e8b164",
+    "string": "#9cd896",
     "attrName": "#a6b8f5",
-    "builtin": "#63d2d9",
-    "operator": "#89c9d8",
+    "builtin": "#5cd3dc",
+    "operator": "#7ab2c6",
     "variable": "#eceff2",
-    "attrValue": "#a7dfb8",
+    "attrValue": "#c4e6b8",
     "keyword": "#baa0ff",
     "function": "#7dc0ff",
-    "className": "#f0d596",
-    "regex": "#e59ac2"
+    "className": "#f3dea2",
+    "regex": "#df96dd"
   },
   "wallpapers": {
     "home": {
@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/tide-wallpaper.webp",
       "rendering": "auto",
-      "opacity": 0.35
+      "opacity": 0.3
     },
     "chatColumn": {
       "src": "assets/chat-column-wallpaper.svg",
