@@ -20,9 +20,15 @@
   ```
   后续主题有更新时，再次执行同一条安装命令即可直接覆盖升级到最新版本。
 - **无命令行工具（直接克隆仓库）**：
-  ```bash
-  git clone https://github.com/richelieu042/codex-tide-theme.git ~/.gemini/config/plugins/codex-tide-theme
-  ```
+  - **macOS / Linux**：
+    ```bash
+    git clone https://github.com/richelieu042/codex-tide-theme.git ~/.gemini/config/plugins/codex-tide-theme
+    ```
+  - **Windows**：
+    ```powershell
+    git clone https://github.com/richelieu042/codex-tide-theme.git "$env:USERPROFILE\.gemini\config\plugins\codex-tide-theme"
+    ```
+    （在 `cmd` 中可使用 `"%USERPROFILE%\.gemini\config\plugins\codex-tide-theme"`。）
   后续主题有改动时，进入该目录执行 `git pull` 即可同步更新（反重力会自动刷新已加载的主题文件）。
 
 ### 2. 应用主题
