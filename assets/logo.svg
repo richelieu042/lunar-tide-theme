@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <defs>
-    <radialGradient id="codexSky" cx="42%" cy="28%" r="76%">
+    <radialGradient id="lunarSky" cx="42%" cy="28%" r="76%">
       <stop offset="0%" stop-color="#28303a"/>
       <stop offset="62%" stop-color="#1b2026"/>
       <stop offset="100%" stop-color="#121519"/>
@@ -28,7 +28,7 @@
     </clipPath>
   </defs>
   <!-- Cool charcoal-slate circular badge with glacial-cyan stroke -->
-  <circle cx="64" cy="64" r="50" fill="url(#codexSky)" stroke="#7ec8d9" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="50" fill="url(#lunarSky)" stroke="#7ec8d9" stroke-width="2.5"/>
   <circle cx="64" cy="64" r="44" fill="none" stroke="#e6f3ff" stroke-opacity="0.14" stroke-width="1"/>
   <g clip-path="url(#badgeClip)">
     <!-- Horizon mist echoing the moonlit ocean wallpaper -->

@@ -1,8 +1,8 @@
-# 潮汐主题（Codex Tide Theme）
+# 月潮主题（Lunar Tide Theme）
 
 专为**反重力**打造的冷调炭岩暗色界面主题插件，采用冰川青（`#7ec8d9`）主强调色、高对比度语义化代码配色与月夜海潮系列壁纸。
 
-![Codex Tide Theme 界面预览](assets/preview.webp)
+![Lunar Tide Theme 界面预览](assets/preview.webp)
 
 ## 设计亮点
 
@@ -16,21 +16,21 @@
 
 - **通过 `agy` 命令行一键安装**：
   ```bash
-  agy plugin install https://github.com/richelieu042/codex-tide-theme
+  agy plugin install https://github.com/richelieu042/lunar-tide-theme
   ```
   后续主题有更新时，再次执行同一条安装命令即可直接覆盖升级到最新版本。
 - **无命令行工具（直接克隆仓库）**：
   - **macOS / Linux**：
     ```bash
-    git clone https://github.com/richelieu042/codex-tide-theme.git ~/.gemini/config/plugins/codex-tide-theme
+    git clone https://github.com/richelieu042/lunar-tide-theme.git ~/.gemini/config/plugins/lunar-tide-theme
     ```
   - **Windows**：
     ```powershell
-    git clone https://github.com/richelieu042/codex-tide-theme.git "$env:USERPROFILE\.gemini\config\plugins\codex-tide-theme"
+    git clone https://github.com/richelieu042/lunar-tide-theme.git "$env:USERPROFILE\.gemini\config\plugins\lunar-tide-theme"
     ```
-    （在 `cmd` 中可使用 `"%USERPROFILE%\.gemini\config\plugins\codex-tide-theme"`。）
+    （在 `cmd` 中可使用 `"%USERPROFILE%\.gemini\config\plugins\lunar-tide-theme"`。）
   后续主题有改动时，进入该目录执行 `git pull` 即可同步更新（反重力会自动刷新已加载的主题文件）。
 
 ### 2. 应用主题
 
-在反重力插件管理页面确认 **`Codex Tide Theme`** 插件处于启用状态，在主题卡片中点击 **Apply**（应用）；或前往 **Settings > Appearance > Preset**（外观设置 > 主题预设），选择 **`Codex Tide`** 即可生效。
+在反重力插件管理页面确认 **`Lunar Tide Theme`** 插件处于启用状态，在主题卡片中点击 **Apply**（应用）；或前往 **Settings > Appearance > Preset**（外观设置 > 主题预设），选择 **`Lunar Tide`** 即可生效。
