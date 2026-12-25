@@ -6,8 +6,8 @@
 
 ## 设计亮点
 
-- **统一的冷调炭岩层级**：画布（`#17191c`）、侧边栏（`#1e2125`）与卡片（`#25292e`）保持一致的冷灰石板层次，搭配月光色调微透细边框，并支持高对比度模式。
-- **清晰易辨的语法配色**：明确区分行内代码（`#96dce6`）、对象属性（`#bae0f7`）、标签（`#f285a8`）、属性名（`#a6b8f5`）、字符串（`#9cd896`）、运算符（`#7ab2c6`）、内置符号（`#5cd3dc`）、函数（`#7dc0ff`）、关键字（`#baa0ff`）、类型（`#f3dea2`）与常量（`#f09f78`），在不同层级表面均具备高可读对比度。
+- **统一的冷调炭岩层级**：画布（`#17191c`）、侧边栏（`#1e2125`）与卡片（`#25292e`）保持一致的冷灰石板层次，搭配月光色调微透细边框与状态色（链接 `#82b8f5`、成功 `#57d4ad`、警告 `#e6bc70`、错误 `#ef8585`），并支持高对比度模式。
+- **清晰易辨的语法配色**：明确区分注释（`#9ba7ba`）、标点（`#bcc6d2`）、变量（`#eceff2`）、行内代码（`#96dce6`）、对象属性（`#bae0f7`）、标签（`#f78eb6`）、属性名（`#c2d0ff`）、属性值（`#c5edd8`）、字符串（`#9cd896`）、新增/删除（`#57d4ad` / `#ef8585`）、运算符（`#7ab2c6`）、内置符号（`#5cd3dc`）、函数（`#70ceff`）、关键字（`#ba92f8`）、正则（`#df96dd`）、类型（`#f3dea2`）、数值（`#f0be5e`）与常量（`#eb8b67`），全纯色表面均满足 WCAG AA 并兼顾色弱辨识度。
 - **2K 海潮壁纸与细框玻璃阅读列**：首页与对话界面配备 2K 高清月夜海潮背景壁纸（WebP），搭配细框半透明阅读列，即使在明亮的月光高光区域也能保持清晰稳定的文字对比度。
 
 ## 安装与使用
@@ -46,13 +46,16 @@
 ### Install
 
 ```bash
-# Recommended: agy CLI
+# Recommended: agy CLI (re-run to upgrade)
 agy plugin install https://github.com/richelieu042/lunar-tide-theme
 
-# Or clone directly
+# Or clone directly (macOS / Linux)
 git clone https://github.com/richelieu042/lunar-tide-theme.git ~/.gemini/config/plugins/lunar-tide-theme
+
+# Windows (PowerShell; use "%USERPROFILE%\.gemini\config\plugins\lunar-tide-theme" in cmd)
+git clone https://github.com/richelieu042/lunar-tide-theme.git "$env:USERPROFILE\.gemini\config\plugins\lunar-tide-theme"
 ```
 
-Enable **`Lunar Tide Theme`** in Plugins Manager and select **`Lunar Tide`** under **Settings > Appearance > Preset**.
+Run `git pull` inside the cloned directory to update. Enable **`Lunar Tide Theme`** in Plugins Manager and select **`Lunar Tide`** under **Settings > Appearance > Preset**.
 
 **License:** `MITNC-1.0` (custom license; see [LICENSE](LICENSE)).

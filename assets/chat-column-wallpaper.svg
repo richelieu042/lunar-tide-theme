@@ -1,42 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
   <defs>
-    <!-- Translucent reading-pane veil anchored directly between the left/right framing hairlines -->
-    <linearGradient id="readingVeil" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#17191c" stop-opacity="0.14"/>
-      <stop offset="1.5%" stop-color="#17191c" stop-opacity="0.44"/>
-      <stop offset="5%" stop-color="#17191c" stop-opacity="0.59"/>
-      <stop offset="95%" stop-color="#17191c" stop-opacity="0.59"/>
-      <stop offset="98.5%" stop-color="#17191c" stop-opacity="0.44"/>
-      <stop offset="100%" stop-color="#17191c" stop-opacity="0.14"/>
+    <!-- Horizontal edge ramp for the reading veil (fixed 40px wide on both edges at any window width) -->
+    <linearGradient id="veilLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </linearGradient>
-    <!-- Subtle inner glacial-cyan glass refraction next to framing hairlines -->
-    <linearGradient id="edgeSheen" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="veilRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.24"/>
+    </linearGradient>
+    <!-- Fixed 32px inner glacial-cyan glass refraction next to framing hairlines -->
+    <linearGradient id="sheenLeft" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0.055"/>
-      <stop offset="3.5%" stop-color="#7ec8d9" stop-opacity="0"/>
-      <stop offset="96.5%" stop-color="#7ec8d9" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0.055"/>
-    </linearGradient>
-    <!-- Vertical fade mask so reading veil and inner glass sheen fade seamlessly with the framing hairlines -->
-    <linearGradient id="sheenFadeGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
-      <stop offset="0%" stop-color="#000000"/>
-      <stop offset="4%" stop-color="#ffffff"/>
-      <stop offset="96%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#000000"/>
-    </linearGradient>
-    <mask id="sheenMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000">
-      <rect x="0" y="0" width="1000" height="1000" fill="url(#sheenFadeGrad)"/>
-    </mask>
-    <!-- Vertical fade for glacial-cyan framing hairlines (userSpaceOnUse avoids 0-width line bbox bug) -->
-    <linearGradient id="hairlineFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
-      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0"/>
-      <stop offset="4%" stop-color="#7ec8d9" stop-opacity="0.15"/>
-      <stop offset="96%" stop-color="#7ec8d9" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="sheenRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0.055"/>
+    </linearGradient>
+    <!-- Vertical fade shared by reading veil, edge sheen, and framing hairlines -->
+    <linearGradient id="verticalFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="4%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="96%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="columnFade" maskContentUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="url(#verticalFade)"/>
+    </mask>
+    <linearGradient id="hairlineFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0"/>
+      <stop offset="4%" stop-color="#7ec8d9" stop-opacity="0.16"/>
+      <stop offset="96%" stop-color="#7ec8d9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Veil alpha mask: opaque center + fixed 40px soft ramps pinned to left/right edges -->
+    <mask id="veilEdgeMask" maskContentUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#000000"/>
+      <rect x="40" y="0" width="100%" height="100%" fill="#ffffff"/>
+      <svg x="100%" y="0" width="40" height="100%" overflow="visible">
+        <rect x="-40" y="0" width="40" height="100%" fill="#000000"/>
+        <rect x="-40" y="0" width="40" height="100%" fill="url(#veilRight)"/>
+      </svg>
+      <rect x="0" y="0" width="40" height="100%" fill="url(#veilLeft)"/>
+    </mask>
   </defs>
 
-  <rect x="1.5" y="0" width="997" height="1000" fill="url(#readingVeil)" mask="url(#sheenMask)"/>
-  <rect x="1.5" y="0" width="997" height="1000" fill="url(#edgeSheen)" mask="url(#sheenMask)"/>
-  <line x1="1.5" y1="0" x2="1.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>
-  <line x1="998.5" y1="0" x2="998.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <g mask="url(#columnFade)">
+    <rect x="0" y="0" width="100%" height="100%" fill="#17191c" fill-opacity="0.59" mask="url(#veilEdgeMask)"/>
+    <rect x="1" y="0" width="32" height="100%" fill="url(#sheenLeft)"/>
+    <svg x="100%" y="0" width="33" height="100%" overflow="visible">
+      <rect x="-33" y="0" width="32" height="100%" fill="url(#sheenRight)"/>
+    </svg>
+  </g>
+  <rect x="0" y="0" width="1" height="100%" fill="url(#hairlineFade)"/>
+  <svg x="100%" y="0" width="1" height="100%" overflow="visible">
+    <rect x="-1" y="0" width="1" height="100%" fill="url(#hairlineFade)"/>
+  </svg>
 </svg>

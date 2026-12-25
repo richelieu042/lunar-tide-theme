@@ -24,7 +24,7 @@
       <stop offset="100%" stop-color="#1b2026" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="badgeClip">
-      <circle cx="64" cy="64" r="49"/>
+      <circle cx="64" cy="64" r="48.75"/>
     </clipPath>
   </defs>
   <!-- Cool charcoal-slate circular badge with glacial-cyan stroke -->
@@ -37,7 +37,7 @@
     <circle cx="56" cy="47" r="24" fill="url(#moonHalo)"/>
     <path d="M62 30 A16 16 0 1 0 71 58 A13 13 0 1 1 62 30 Z" fill="#eceff2"/>
     <!-- Warm amber, pearl, and twilight-lavender stars -->
-    <circle cx="80" cy="40" r="2.6" fill="#e8b872"/>
+    <circle cx="80" cy="40" r="2.6" fill="#f0be5e"/>
     <circle cx="41" cy="36" r="1.4" fill="#eceff2" opacity="0.82"/>
     <circle cx="88" cy="54" r="1.4" fill="#baa0ff" opacity="0.88"/>
     <!-- Layered glacial-cyan tide waves -->
