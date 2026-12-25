@@ -16,11 +16,11 @@
       <stop offset="96.5%" stop-color="#7ec8d9" stop-opacity="0"/>
       <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0.055"/>
     </linearGradient>
-    <!-- Vertical fade mask so inner glass sheen fades seamlessly with the framing hairlines -->
+    <!-- Vertical fade mask so reading veil and inner glass sheen fade seamlessly with the framing hairlines -->
     <linearGradient id="sheenFadeGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
       <stop offset="0%" stop-color="#000000"/>
-      <stop offset="5%" stop-color="#ffffff"/>
-      <stop offset="95%" stop-color="#ffffff"/>
+      <stop offset="4%" stop-color="#ffffff"/>
+      <stop offset="96%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
     <mask id="sheenMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000">
@@ -29,13 +29,13 @@
     <!-- Vertical fade for glacial-cyan framing hairlines (userSpaceOnUse avoids 0-width line bbox bug) -->
     <linearGradient id="hairlineFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
       <stop offset="0%" stop-color="#7ec8d9" stop-opacity="0"/>
-      <stop offset="5%" stop-color="#7ec8d9" stop-opacity="0.15"/>
-      <stop offset="95%" stop-color="#7ec8d9" stop-opacity="0.15"/>
+      <stop offset="4%" stop-color="#7ec8d9" stop-opacity="0.15"/>
+      <stop offset="96%" stop-color="#7ec8d9" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#7ec8d9" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect x="1.5" y="0" width="997" height="1000" fill="url(#readingVeil)"/>
+  <rect x="1.5" y="0" width="997" height="1000" fill="url(#readingVeil)" mask="url(#sheenMask)"/>
   <rect x="1.5" y="0" width="997" height="1000" fill="url(#edgeSheen)" mask="url(#sheenMask)"/>
   <line x1="1.5" y1="0" x2="1.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>
   <line x1="998.5" y1="0" x2="998.5" y2="1000" stroke="url(#hairlineFade)" stroke-width="1" vector-effect="non-scaling-stroke"/>

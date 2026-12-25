@@ -23,8 +23,8 @@
     "cardBorderStrong": "#e6f3ff40"
   },
   "syntax": {
-    "comment": "#939eb0",
-    "punctuation": "#b4beca",
+    "comment": "#9ba7ba",
+    "punctuation": "#bcc6d2",
     "property": "#bae0f7",
     "deleted": "#ef8585",
     "inserted": "#57d4ad",
@@ -36,7 +36,7 @@
     "builtin": "#5cd3dc",
     "operator": "#7ab2c6",
     "variable": "#eceff2",
-    "attrValue": "#c4e6b8",
+    "attrValue": "#c5edd8",
     "keyword": "#baa0ff",
     "function": "#7dc0ff",
     "className": "#f3dea2",
