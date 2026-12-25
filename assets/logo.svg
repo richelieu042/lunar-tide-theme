@@ -39,7 +39,7 @@
     <!-- Warm amber, pearl, and twilight-lavender stars -->
     <circle cx="80" cy="40" r="2.6" fill="#f0be5e"/>
     <circle cx="41" cy="36" r="1.4" fill="#eceff2" opacity="0.82"/>
-    <circle cx="88" cy="54" r="1.4" fill="#baa0ff" opacity="0.88"/>
+    <circle cx="88" cy="54" r="1.4" fill="#ba92f8" opacity="0.88"/>
     <!-- Layered glacial-cyan tide waves -->
     <path d="M12 76 Q36 66, 62 76 T116 74 L116 116 L12 116 Z" fill="url(#waveBack)"/>
     <path d="M12 85 Q40 75, 68 85 T116 83 L116 116 L12 116 Z" fill="url(#waveFront)" opacity="0.93"/>
